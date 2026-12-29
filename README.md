@@ -6,6 +6,14 @@
 
 `React 18` `Vite` `Tailwind CSS` `React Router` `Gemini API`
 
+## Screenshots
+
+![Ranked matches for one client](screenshots/matches.png)
+
+![Client directory](screenshots/clients.png)
+
+All people shown are made up.
+
 ## Highlights
 
 - **Transparent scoring:** each match gets 0 to 100 points in five groups, and the card shows the points per group.
